@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>家族传承与进化 · 决策操作系统</title>
+<style>
+:root {
+  --bg: #f5f5f7;
+  --card: #ffffff;
+  --text: #1d1d1f;
+  --secondary: #86868b;
+  --accent: #0071e3;
+  --border: #d2d2d7;
+  --shadow: 0 4px 24px rgba(0,0,0,0.06);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  font-size: 17px;
+}
+header {
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: saturate(180%) blur(20px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid var(--border);
+  padding: 1rem 2rem;
+}
+nav { max-width: 1120px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+nav a { color: var(--text); text-decoration: none; margin-left: 1.5rem; font-weight: 500; }
+.hero { max-width: 1120px; margin: 4rem auto; padding: 0 2rem; text-align: center; }
+.hero h1 { font-size: 3.5rem; font-weight: 600; letter-spacing: -0.02em; margin-bottom: 1rem; }
+.hero p { font-size: 1.25rem; color: var(--secondary); max-width: 680px; margin: 0 auto; }
+section { max-width: 1120px; margin: 0 auto 4rem; padding: 0 2rem; }
+.card {
+  background: var(--card);
+  border-radius: 18px;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(0,0,0,0.04);
+}
+h2 { font-size: 2rem; font-weight: 600; margin-bottom: 1.5rem; letter-spacing: -0.01em; }
+h3 { font-size: 1.35rem; font-weight: 600; margin: 1.5rem 0 0.75rem; }
+ul, ol { padding-left: 1.5rem; margin-bottom: 1rem; }
+li { margin-bottom: 0.5rem; }
+.badge { display: inline-block; background: #e8f4fd; color: var(--accent); padding: 0.25rem 0.75rem; border-radius: 12px; font-size: 0.85rem; font-weight: 500; margin-bottom: 1rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+footer { text-align: center; padding: 3rem 2rem; color: var(--secondary); font-size: 0.9rem; }
+@media (max-width: 768px) {
+  .hero h1 { font-size: 2.5rem; }
+  nav a { margin-left: 1rem; font-size: 0.9rem; }
+}
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <strong>家族传承 OS</strong>
+    <div>
+      <a href="#expert">专家方法</a>
+      <a href="#ai">AI分层</a>
+      <a href="#models">思维模型</a>
+      <a href="#risks">风险清单</a>
+    </div>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>家族传承与进化</h1>
+  <p>从一手史料到可验证闭环 · 失败与成功的拆解 · 决策沙盘</p>
+</div>
+
+<section id="expert">
+  <h2>第一件事：专家级重写需求</h2>
+  <div class="card">
+    <div class="badge">顶尖专家会额外做的事</div>
+    <ul>
+      <li>建立可证伪的假设集：不是描述“大致流程”，而是明确“什么条件下传承失败的概率显著上升”，并设计对照实验或自然实验。</li>
+      <li>量化灭系率与代际衰减：使用人口统计学数据计算无后裔概率，而非定性案例。</li>
+      <li>区分基因传承、文化传承、资本/组织传承三层，并建模它们的交互（gene-culture coevolution）。</li>
+      <li>做失败模式逆向工程：从灭绝案例反推关键断裂点，而非只收集成功故事。</li>
+      <li>交叉验证：历史档案 + 现代家族企业面板数据 + 遗传系谱。</li>
+    </ul>
+  </div>
+  <div class="card">
+    <div class="badge">原始一手素材</div>
+    <ul>
+      <li>历史：欧洲君主制 primogeniture 数据集（1000–1800，961位君主）、英国贵族灭系率（Stone, Laslett）。</li>
+      <li>人口：瑞典Skellefteå四代谱系（1885–2007）、中世纪意大利姓氏灭绝研究。</li>
+      <li>家族企业：IAB Establishment Panel、德国元分析（75,522家企业）、Russell Reynolds 2025全球领导力监测。</li>
+      <li>文化演化：Cavalli-Sforza & Feldman 定量模型原始论文、猎人采集者社会学习田野数据。</li>
+      <li>公司档案：Agnelli、Hermès、Vanderbilt、Medici 原始商业与家族记录。</li>
+    </ul>
+  </div>
+  <div class="card">
+    <div class="badge">具体方法与工具</div>
+    <ul>
+      <li>分支过程（branching process）与马尔可夫灭绝模型。</li>
+      <li>系统文献综述 + 元分析（meta-analysis）。</li>
+      <li>纵向案例研究（多代深度访谈 + 档案）。</li>
+      <li>定量文化演化模型（垂直/水平/斜向传播）。</li>
+      <li>工具：R/Python 人口统计仿真、genealogy software、NVivo 质性编码、GitHub 版本化知识库。</li>
+    </ul>
+  </div>
+  <div class="card">
+    <div class="badge">客观可信依据</div>
+    <p>独立可复现：剑桥 APSR 论文数据集、ScienceDirect 元分析、PNAS 文化传播研究、公开人口登记数据。任何第三方可下载原始数据重跑统计。结论需标注置信区间与限制条件，而非单一叙事。</p>
+  </div>
+  <div class="card">
+    <h3>重写后的需求</h3>
+    <p>以可证伪标准，拆解家族（或类家族组织）跨代传承的流程：从一手谱系、企业面板与文化演化数据出发，量化失败率（约70%未到第二代、88%未到第三代），识别关键断裂点（无规划、能力错配、资本稀释、文化失配），构建成功案例的最小可行机制（primogeniture 类明确规则、早期能力筛选、独立评估），输出可复现的评估集与决策清单。</p>
+  </div>
+</section>
+
+<section id="ai">
+  <h2>第二件事：不同年薪层级的AI使用方式</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>30w–80w</h3>
+      <p>效率放大器。人工定框架，AI填细节+全量审核。目标：砍重复劳动，多组实验。</p>
+    </div>
+    <div class="card">
+      <h3>100w–300w</h3>
+      <p>自动化实验台。自建Agent跑消融、评估集、多模型交叉校验。人负责假设与失败解读。</p>
+    </div>
+    <div class="card">
+      <h3>500w–千万</h3>
+      <p>假设生成器 + 红队。定义新Benchmark、自改进闭环、对抗推演。人守目标函数与资源谈判。</p>
+    </div>
+    <div class="card">
+      <h3>上亿</h3>
+      <p>决策沙盘。推演路线概率、算力/人才/资本机会成本。人承担不对称下注风险。</p>
+    </div>
+  </div>
+  <div class="card">
+    <p><strong>核心区分</strong>：不是谁prompt写得好，而是谁定义评价标准、掌握验证回路、控制目标函数。AI负责生成，人负责设计裁判。</p>
+  </div>
+</section>
+
+<section id="models">
+  <h2>第八件事：核心思维模型核对</h2>
+  <div class="card">
+    <ul>
+      <li><strong>第一性原理</strong>：传承的不可推翻约束是生物繁殖限制 + 文化/资本可独立传递。从这里推导，而非“家族应该永续”。</li>
+      <li><strong>系统思维</strong>：反馈回路包括能力筛选延迟、情感绑定、外部竞争。</li>
+      <li><strong>概率思维</strong>：默认高失败率，计算期望值而非追求零风险。</li>
+      <li><strong>逆向思维</strong>：先列出“如何确保第三代失败”，再反向规避。</li>
+      <li><strong>帕累托</strong>：少数规则（明确继承顺序、早期独立评估）解释大部分结果差异。</li>
+      <li><strong>反脆弱</strong>：成功传承不是避免波动，而是在波动中筛选出更强的下一代机制。</li>
+    </ul>
+  </div>
+</section>
+
+<section id="risks">
+  <h2>第七件事：风险规避清单（精选）</h2>
+  <div class="card">
+    <ol>
+      <li>信息过载型分析瘫痪 → 只做主动搜索，固定时间改作品集/投递。</li>
+      <li>完美主义陷阱 → 硬截止“够用版”案例。</li>
+      <li>城市选择过度优化 → 两边同时投，用回复率决定。</li>
+      <li>沉没成本绑定旧经验 → 问题导向叙事，而非“从游戏转过来”。</li>
+      <li>确认偏误 → 强制记录不利信息。</li>
+      <li>目标漂移 → 一句话优先级贴显眼处。</li>
+    </ol>
+  </div>
+</section>
+
+<footer>
+  基于一手研究与可验证方法构建 · 最终决策权在使用者 · 2026-12-13
+</footer>
+</body>
+</html>
